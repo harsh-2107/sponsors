@@ -1,0 +1,87 @@
+[
+  {
+    "src": "./sponsors/vivo.jpg",
+    "alt": "VIVO - smartphone brand",
+    "href": "https://www.vivo.com/"
+  },
+  {
+    "src": "./sponsors/lenskart.png",
+    "alt": "Lenskart - eyewear",
+    "href": "https://www.lenskart.com/"
+  },
+  {
+    "src": "./sponsors/gfg.jpg",
+    "alt": "GeeksforGeeks - developer learning platform",
+    "href": "https://www.geeksforgeeks.org/"
+  },
+  {
+    "src": "./sponsors/coding-ninjas.png",
+    "alt": "Coding Ninjas - coding education",
+    "href": "https://www.codingninjas.com/"
+  },
+  {
+    "src": "./sponsors/portronics.jpg",
+    "alt": "Portronics - electronics & accessories",
+    "href": "https://www.portronics.com/"
+  },
+  {
+    "src": "./sponsors/zebronics.webp",
+    "alt": "Zebronics - consumer electronics",
+    "href": "https://zebronics.com/"
+  },
+  {
+    "src": "./sponsors/lakme.jpg",
+    "alt": "Lakmé - cosmetics and beauty products",
+    "href": "https://www.lakmeindia.com/"
+  },
+  {
+    "src": "./sponsors/saregama.jpg",
+    "alt": "Saregama",
+    "href": "https://www.saregama.com/"
+  },
+  {
+    "src": "./sponsors/sbi.webp",
+    "alt": "State Bank of India",
+    "href": "https://www.sbi.co.in/"
+  },
+  {
+    "src": "./sponsors/tcs.png",
+    "alt": "TCS",
+    "href": "https://www.tcs.com/"
+  },
+  {
+    "src": "./sponsors/appxbuild.jpg",
+    "alt": "AppXBuild Technologies",
+    "href": "https://appxbuild.com/"
+  },
+  {
+    "src": "./sponsors/vedic-valley.webp",
+    "alt": "Vedic Valley",
+    "href": "https://vedicvalley.com/"
+  },
+  {
+    "src": "./sponsors/abhibus.webp",
+    "alt": "Abhibus",
+    "href": "https://www.abhibus.com/"
+  },
+  {
+    "src": "./sponsors/stockgro.png",
+    "alt": "StockGro",
+    "href": "https://www.stockgro.club/"
+  },
+  {
+    "src": "./sponsors/synoriq.jpg",
+    "alt": "Synoriq",
+    "href": "https://www.synoriq.com/"
+  },
+  {
+    "src": "./sponsors/wolfram.png",
+    "alt": "WolframAlpha",
+    "href": "https://www.wolframalpha.com/"
+  },
+  {
+    "src": "./sponsors/hcltech.jpg",
+    "alt": "HCL Tech",
+    "href": "https://www.hcltech.com/"
+  }
+]
